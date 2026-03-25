@@ -1,0 +1,46 @@
+{
+  "name": "mini-zoho-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2"
+  }
+}
+```
+
+3. Click **File → Save As**
+4. Filename: `package.json`
+5. Save as type: **All Files** *(important! not .txt)*
+6. Save it into your `mini-zoho-backend` folder
+
+---
+
+### 📄 Create `.env.example` for Backend
+
+1. Open a **new Notepad**
+2. Paste this:
+```
+APPS_SCRIPT_URL=https://script.google.com/macros/s/YOUR_SCRIPT_ID/exec
+PORT=4000
+```
+
+3. **File → Save As**
+4. Filename: `.env.example`
+5. Save as type: **All Files**
+6. Save into `mini-zoho-backend` folder
+
+---
+
+### ✅ Your `mini-zoho-backend` folder should now have:
+```
+mini-zoho-backend/
+├── server.js
+├── package.json
+└── .env.example
